@@ -1,6 +1,6 @@
 # SpectraGrab
 
-SpectraGrab is a Windows media downloader prototype built with WPF and .NET 8.
+SpectraGrab is a Windows media downloader built with WPF and .NET 8. The current published build is the Windows-only **v0.3.0** release (unsigned), published from `main` — see *Cross-platform releases* below for exactly what that does and does not claim.
 
 Tagline: Capture public, unprotected media from sites yt-dlp supports, plus discovered HLS/DASH and direct media.
 
@@ -47,4 +47,6 @@ The former root `build` (an unapplied HLS patch email) and `code` (a tree listin
 
 ## Cross-platform releases
 
-The shared product version and feature parity contract are tracked in `FEATURE_PARITY.json` and `docs/CROSS_PLATFORM_SYNC.md`. Windows CI does not publish releases; the coordinated release workflow blocks publishing until the Windows, Android, and iOS versions, parity states, and current platform CI runs are verified.
+The shared product version and feature parity contract are tracked in `FEATURE_PARITY.json` and `docs/CROSS_PLATFORM_SYNC.md`.
+
+Windows-only releases **are** published from `main`: the latest is **v0.3.0** (self-contained win-x64, single-file bundle, unsigned), whose build includes the boot-readiness and one-click tool-install fixes from PR #17. As that release's own notes state, it is **not** a coordinated cross-platform release: `FEATURE_PARITY.json` remains unverified for Windows, Android, and iOS, and a live Windows download/HLS/capture run has not yet been done. The coordinated cross-platform release remains blocked until the Windows, Android, and iOS versions, parity states, and current platform CI runs are verified.
